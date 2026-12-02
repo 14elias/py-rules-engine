@@ -68,7 +68,7 @@ print(rule.evaluate(user))   # True
 
 ---
 
-## 🧠 Core Concepts
+## Core Concepts
 
 ### Field — The Main DSL Builder
 
@@ -236,7 +236,7 @@ from rules_engine.predicates import (
 
 ### Key Classes
 
-- **Field** — DSL entry point for building rules
+- **Field** — Domain Specific Language entry point for building rules
 - **Rule** — Base class for all rules (used mainly for deserialization)
 - **Predicate** — Base class for predicates used in `.any()` / `.all()`
 
